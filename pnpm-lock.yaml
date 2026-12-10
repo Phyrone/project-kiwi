@@ -63,8 +63,8 @@ importers:
         specifier: ^9.0.0
         version: 9.4.3
       '@dicebear/initials':
-        specifier: ^8.0.2
-        version: 8.0.3(@dicebear/core@9.4.3)
+        specifier: ^9.0.0
+        version: 9.4.3(@dicebear/core@9.4.3)
       '@dicebear/thumbs':
         specifier: ^8.0.2
         version: 8.0.2(@dicebear/core@9.4.3)
@@ -1015,11 +1015,11 @@ packages:
     resolution: {integrity: sha512-9ITrQI57k3p5hKuU8HZJ1d0kPdrmTKEJDOdlKQ8CpaChbtmnD1R+dtWmNz5IesYThXM8F64pJ0ZvJ2rsY8Hciw==}
     engines: {node: '>=18.0.0'}
 
-  '@dicebear/initials@8.0.3':
-    resolution: {integrity: sha512-CE0rfFOh5kC4JlQ8gBudzBm6pfF0Wv+zGzYwM6QdCC8IY1AcC0rT3gy2ylVH5XaTUtaayR2iozFgOgxDtP4fLA==}
-    engines: {node: '>=16.0.0'}
+  '@dicebear/initials@9.4.3':
+    resolution: {integrity: sha512-/3Mzpr0FciRPWqxswOOsgjyO6tE7ZhNax/kXES050rnw8XdJ/viezN+Ip7FtNfXm+QF7sboxE8JX3L3hq54rIw==}
+    engines: {node: '>=18.0.0'}
     peerDependencies:
-      '@dicebear/core': ^8.0.0
+      '@dicebear/core': ^9.0.0
 
   '@dicebear/thumbs@8.0.2':
     resolution: {integrity: sha512-sHKuGbd3TW9eihMvjv2Wg/gqkNgPeXyWA/cmMKSFb0BRGK2AiGyrLnRswdx4YkWVsTLd+WH2GQC4o6HMGnAJ/Q==}
@@ -8484,7 +8484,7 @@ snapshots:
     dependencies:
       '@types/json-schema': 7.0.15
 
-  '@dicebear/initials@8.0.3(@dicebear/core@9.4.3)':
+  '@dicebear/initials@9.4.3(@dicebear/core@9.4.3)':
     dependencies:
       '@dicebear/core': 9.4.3
 
